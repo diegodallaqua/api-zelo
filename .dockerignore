@@ -1,0 +1,10 @@
+# Fora do contexto do build: segredos locais, artefatos e arquivos que a imagem não usa.
+.env
+.git
+.github
+.idea
+.vscode
+target
+uploads
+scripts
+*.md

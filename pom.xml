@@ -22,7 +22,7 @@
         <bucket4j.version>8.23.0</bucket4j.version>
         <thumbnailator.version>0.4.21</thumbnailator.version>
         <twelvemonkeys.version>3.15.3</twelvemonkeys.version>
-        <awssdk.version>2.59.7</awssdk.version>
+        <awssdk.version>2.59.16</awssdk.version>
     </properties>
 
     <dependencyManagement>
